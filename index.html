@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberShield - Security Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2>🛡️ CyberShield</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#scanner">Message Scanner</a>
+            <a href="#awareness">Cyber Safety</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <h1>Cyber Security Awareness Platform</h1>
+
+        <p>
+            Stay safe from phishing, digital arrest scams
+            and malicious applications.
+        </p>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+
+        <div class="card">
+            <h3>📩 Phishing Detection</h3>
+            <p>Identify suspicious messages and scam keywords.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔗 URL Checker</h3>
+            <p>Check suspicious links for warning signs.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚠️ Digital Arrest</h3>
+            <p>Identify common digital arrest scam patterns.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 App Safety</h3>
+            <p>Identify suspicious application installation requests.</p>
+        </div>
+
+    </section>
+
+    <!-- Scanner Section -->
+    <section id="scanner" class="scanner">
+
+        <h2>🔍 Suspicious Message Scanner</h2>
+
+        <p>Paste a suspicious message or link below.</p>
+
+        <textarea
+            id="message"
+            placeholder="Paste your suspicious message or URL here..."
+        ></textarea>
+
+        <br>
+
+        <button onclick="checkMessage()">
+            Scan Now
+        </button>
+
+        <div id="result"></div>
+
+    </section>
+
+    <!-- Awareness Section -->
+    <section id="awareness" class="awareness">
+
+        <h2>Stay Safe Online</h2>
+
+        <p>Never share your OTP or password with strangers.</p>
+
+        <p>Do not install applications from unknown sources.</p>
+
+        <p>Do not trust threatening calls claiming to be from police.</p>
+
+        <p>Always verify website addresses before clicking links.</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>CyberShield | Cyber Security Awareness Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
